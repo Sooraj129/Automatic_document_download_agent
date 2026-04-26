@@ -1,0 +1,74 @@
+{
+  "counties": [
+    {
+      "name": "HCAD",
+      "base_url": "https://onlineprotest.hcad.org",
+      "search_type": "account_number",
+      "requires_login": true,
+      "scrape_type": "selenium",
+      "status": "FREE",
+      "enabled": true,
+      "scraper": "hcad.py"
+    },
+    {
+      "name": "Dallas",
+      "base_url": "https://onlineprotest.dallascad.org",
+      "search_type": "account_number",
+      "requires_login": true,
+      "scrape_type": "selenium",
+      "status": "FREE",
+      "enabled": true,
+      "scraper": "dallas.py"
+    },
+    {
+      "name": "Travis",
+      "base_url": "https://onlineprotest.traviscad.org",
+      "search_type": "account_number",
+      "requires_login": true,
+      "scrape_type": "selenium",
+      "status": "FREE",
+      "enabled": true,
+      "scraper": "travis.py"
+    },
+    {
+      "name": "Tarrant",
+      "base_url": "https://onlineprotest.tad.org",
+      "search_type": "account_number",
+      "requires_login": true,
+      "scrape_type": "selenium",
+      "status": "UNKNOWN",
+      "enabled": true,
+      "scraper": "tarrant.py"
+    },
+    {
+      "name": "Bexar",
+      "base_url": "https://onlineprotest.bexarcad.org",
+      "search_type": "account_number",
+      "requires_login": true,
+      "scrape_type": "selenium",
+      "status": "UNKNOWN",
+      "enabled": true,
+      "scraper": "bexar.py"
+    },
+    {
+      "name": "Collin",
+      "base_url": "https://onlineprotest.collincad.org",
+      "search_type": "account_number",
+      "requires_login": true,
+      "scrape_type": "selenium",
+      "status": "UNKNOWN",
+      "enabled": true,
+      "scraper": "collin.py"
+    },
+    {
+      "name": "FortBend",
+      "base_url": "https://onlineprotest.fbcad.org",
+      "search_type": "account_number",
+      "requires_login": true,
+      "scrape_type": "selenium",
+      "status": "UNKNOWN",
+      "enabled": true,
+      "scraper": "fortbend.py"
+    }
+  ]
+}

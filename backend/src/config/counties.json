@@ -1,0 +1,81 @@
+{
+  "counties": [
+    {
+      "name": "HCAD",
+      "scraper": "hcad.py",
+      "schedule": "0 */6 * * *",
+      "enabled": true,
+      "base_url": "https://hcad.org",
+      "search_type": "account_number",
+      "requires_login": true,
+      "scrape_type": "selenium",
+      "validation_status": "FREE"
+    },
+    {
+      "name": "Dallas",
+      "scraper": "dallas.py",
+      "schedule": "0 */6 * * *",
+      "enabled": true,
+      "base_url": "https://onlineprotest.dallascad.org",
+      "search_type": "account_number",
+      "requires_login": true,
+      "scrape_type": "selenium",
+      "validation_status": "FREE"
+    },
+    {
+      "name": "Travis",
+      "scraper": "travis.py",
+      "schedule": "0 */6 * * *",
+      "enabled": true,
+      "base_url": "https://traviscad.org",
+      "search_type": "parcel_id",
+      "requires_login": false,
+      "scrape_type": "requests",
+      "validation_status": "FREE"
+    },
+    {
+      "name": "Tarrant",
+      "scraper": "tarrant.py",
+      "schedule": "0 */6 * * *",
+      "enabled": false,
+      "base_url": "https://www.tad.org",
+      "search_type": "account_number",
+      "requires_login": false,
+      "scrape_type": "requests",
+      "validation_status": "UNKNOWN"
+    },
+    {
+      "name": "Bexar",
+      "scraper": "bexar.py",
+      "schedule": "0 */6 * * *",
+      "enabled": false,
+      "base_url": "https://bexar.realpropertysearch.com",
+      "search_type": "account_number",
+      "requires_login": false,
+      "scrape_type": "playwright",
+      "validation_status": "UNKNOWN"
+    },
+    {
+      "name": "Collin",
+      "scraper": "collin.py",
+      "schedule": "0 */6 * * *",
+      "enabled": false,
+      "base_url": "https://collincad.org",
+      "search_type": "account_number",
+      "requires_login": false,
+      "scrape_type": "requests",
+      "validation_status": "UNKNOWN"
+    },
+    {
+      "name": "FortBend",
+      "scraper": "fortbend.py",
+      "schedule": "0 */6 * * *",
+      "enabled": false,
+      "base_url": "https://www.fbcad.org",
+      "search_type": "account_number",
+      "requires_login": false,
+      "scrape_type": "requests",
+      "validation_status": "UNKNOWN"
+    }
+  ]
+}

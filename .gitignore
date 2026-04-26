@@ -1,0 +1,85 @@
+# ── Secrets / environment ────────────────────────────────────────────────────
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+secrets/
+
+# ── Python ───────────────────────────────────────────────────────────────────
+venv/
+.venv/
+**/venv/
+**/.venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg
+*.egg-info/
+.eggs/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.tox/
+.coverage
+htmlcov/
+build/
+dist/
+*.manifest
+*.spec
+
+# ── Node / frontend ──────────────────────────────────────────────────────────
+node_modules/
+**/node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+.pnpm-store/
+
+# Build artifacts
+frontend/dist/
+frontend/build/
+backend/dist/
+backend/build/
+*.tsbuildinfo
+
+# ── Downloads / generated data ───────────────────────────────────────────────
+downloads/
+output/
+logs/
+cache/
+scraper/rag_service/cache/
+**/faiss.index
+**/faiss_meta.json
+search-index.json
+
+# ── IDE / editor ─────────────────────────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# ── Tooling ──────────────────────────────────────────────────────────────────
+.qodo/
+.history/
+
+# ── OS / misc ────────────────────────────────────────────────────────────────
+*.log
+*.pid
+*.tmp
+
+# ── Screenshots / local artefacts ────────────────────────────────────────────
+screenshots/
+*.pdf
+!scraper/**/sample*.pdf
+
+# ── Archives & local backups (do not push) ───────────────────────────────────
+*.zip
+PropertyAgent_Source_Stage/
+PropertyAgentBackup*/
